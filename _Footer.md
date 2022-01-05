@@ -11,6 +11,7 @@ For a background in low margins (3-5%) of most vfx works see https://nofilmschoo
 An interesting overview of who owns CAD software market
 https://www.linkedin.com/pulse/lobbyist-wars-development-bim-part-5-blackrock-master-artem-boiko/?trackingId=WQ%2Fn6CsDFmdX%2FK5W1MYHkA%3D%3D
 
+The early history is fascinating and some of it is less well known:
 https://github.com/3a1b2c3/Honest-history-of-visual-effects-and-animation/wiki/Early-history:-1800-to-1950
 
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
