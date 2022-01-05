@@ -1,4 +1,3 @@
-## A more honest and complete history of visual effects and animation
 
 Film has always been a volatile business with **techology rapidly evolving and people's taste in movies being hard to predict**, even in its "golden age". Animation and life action film, gaming as well as computer graphics share a lot of history.<br>
 Having a shared source of history (that also includes the not so glamorous sides) should make it easier to talk about where the industry it at and going.<br>
