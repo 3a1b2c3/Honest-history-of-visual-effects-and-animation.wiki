@@ -1,4 +1,5 @@
-
+| Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
+| --            | :----------------------        |     :-:     |      --:   |
 | **1959**<a name="1959></a>| **Events** | **Visual** | **Source**|
 |  **Film**  | **"Ben-Hur"** has the largest budget ($15  million), as well as the **largest sets built** of any film produced at the time  | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ben_hur_1959_poster.jpg/440px-Ben_hur_1959_poster.jpg" width="150"/>](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ben_hur_1959_poster.jpg/440px-Ben_hur_1959_poster.jpg)  | https://en.wikipedia.org/wiki/Ben-Hur_(1959_film) | 
 |     |   |    |    |  
