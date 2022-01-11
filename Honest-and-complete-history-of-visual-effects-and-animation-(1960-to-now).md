@@ -1,5 +1,7 @@
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
+| --            | :----------------------        |     :-:     |      --:   |
 | **2022** <a name="2021"></a>| **Events** | **Visual** | **Source**|
+| **Film**  | Chinese releases like time travel comedy **"Hi Mom**" beat out the few Hollywood realeses at the box office in first half of the pandemic year, later large franchises like **Spiderman**, **Fast and Furious**, **James Bond** return | <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/Hi%2C_Mom_%28film_poster%29.jpg" width="150"/> | https://www.boxofficemojo.com/year/world/|
 | **2021** <a name="2021"></a>| **Events** | **Visual** | **Source**|
 | **Film**  | Chinese releases like time travel comedy **"Hi Mom**" beat out the few Hollywood realeses at the box office in first half of the pandemic year, later large franchises like **Spiderman**, **Fast and Furious**, **James Bond** return | <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/Hi%2C_Mom_%28film_poster%29.jpg" width="150"/> | https://www.boxofficemojo.com/year/world/|
 | **Film**  |  First offical use of machine learning in a feature film : [Digital Domain](#dd) uses its Charlatan tool to re-animate a line for the game-play version of Channing Tatum in the film | <img src="https://user-images.githubusercontent.com/74843139/135922942-394b8a88-84c8-4bff-b399-1d9778a51919.png" width="150"/> | https://beforesandafters.com/2021/08/26/vfx-futures-how-a-deep-learning-renderer-was-used-to-re-animate-a-characters-lines-in-free-guy/|
