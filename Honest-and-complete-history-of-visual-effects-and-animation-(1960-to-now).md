@@ -1,6 +1,8 @@
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
 | --            | :----------------------        |     :-:     |      --:   |
 | **2022** <a name="2021"></a>| **Events** | **Visual** | **Source**|
+| **Studios**  | ‘The Bob’s Burgers Movie,’ Disney’s First 2D Feature In Over A Decade |  |https://www.cartoonbrew.com/feature-film/first-trailer-for-the-bobs-burgers-movie-disneys-first-hand-drawn-feature-in-over-a-decade-212315.html|
+| **2022** <a name="2021"></a>| **Events** | **Visual** | **Source**|
 | **Studios**  | Animation Guild Expands Beyond L.A. With Unionization of Titmouse New York |  | https://www.hollywoodreporter.com/business/business-news/animation-guild-unionizes-titmouse-new-york-expands-1235072285/?fbclid=IwAR0Z4SS5XBOITdXINvGYc3DbYQaPrllg7iBnJniDlLs8dHT_bOdilnUMynY/|
 | **2021** <a name="2021"></a>| **Events** | **Visual** | **Source**|
 | **Film**  | Chinese releases like time travel comedy **"Hi Mom**" beat out the few Hollywood realeses at the box office in first half of the pandemic year, later large franchises like **Spiderman**, **Fast and Furious**, **James Bond** return | <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/Hi%2C_Mom_%28film_poster%29.jpg" width="150"/> | https://www.boxofficemojo.com/year/world/|
