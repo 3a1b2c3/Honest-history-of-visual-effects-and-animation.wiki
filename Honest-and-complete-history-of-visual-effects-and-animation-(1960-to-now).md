@@ -15,6 +15,8 @@ The early history is fascinating and some of it is less well known:
 https://github.com/3a1b2c3/Honest-history-of-visual-effects-and-animation/wiki/Early-history:-1800-to-1950
 
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
+| **2022** <a name="2022"></a>| **Events** | **Visual** | **Source**|
+| **Film**  |  |   |  |
 | --            | :----------------------        |     :-:     |      --:   |
 | **2021** <a name="2021"></a>| **Events** | **Visual** | **Source**|
 | **Film**  | Chinese releases like time travel comedy **"Hi Mom**" beat out the few Hollywood realeses at the box office in first half of the pandemic year, later large franchises like **Spiderman**, **Fast and Furious**, **James Bond** return | <img src="https://upload.wikimedia.org/wikipedia/en/c/c4/Hi%2C_Mom_%28film_poster%29.jpg" width="150"/> | https://www.boxofficemojo.com/year/world/|
