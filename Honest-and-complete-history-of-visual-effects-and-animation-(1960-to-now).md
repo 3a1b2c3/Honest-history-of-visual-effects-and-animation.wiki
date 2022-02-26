@@ -1,6 +1,7 @@
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
 | --            | :----------------------        |     :-:     |      --:   |
 | **2022** <a name="2022"></a>| **Events** | **Visual** | **Source**|
+| **Studios**  | Academy excludes all short film categories oscars and sound and editing from its telecast |  |https://variety.com/2022/awards/awards/oscars-2022-telecast-categories-cut-1235187841/|
 | **Studios**  | ‘The Bob’s Burgers Movie,’ Disney’s First 2D Feature In Over A Decade |  |https://www.cartoonbrew.com/feature-film/first-trailer-for-the-bobs-burgers-movie-disneys-first-hand-drawn-feature-in-over-a-decade-212315.html|
 | **Studios**  | Animation Guild Expands Beyond L.A. With Unionization of Titmouse New York |  | https://www.hollywoodreporter.com/business/business-news/animation-guild-unionizes-titmouse-new-york-expands-1235072285/?fbclid=IwAR0Z4SS5XBOITdXINvGYc3DbYQaPrllg7iBnJniDlLs8dHT_bOdilnUMynY/|
 | **2021** <a name="2021"></a>| **Events** | **Visual** | **Source**|
