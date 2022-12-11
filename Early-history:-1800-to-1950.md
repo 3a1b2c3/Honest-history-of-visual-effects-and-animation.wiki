@@ -1,9 +1,9 @@
 | Year <img width=20/>| <img width=400/> | <img width=150/> | <img width=100/>|
 | --            | :----------------------        |     :-:     |      --:   |
-| **1959** <a name="1959></a>| **Events** | **Visual** | **Source**|
+| **1959** <a name="1959"></a>| **Events** | **Visual** | **Source**|
 |  **Film**  | **"Ben-Hur"** has the largest budget ($15  million), as well as the **largest sets built** of any film produced at the time  | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ben_hur_1959_poster.jpg/440px-Ben_hur_1959_poster.jpg" width="150"/>](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ben_hur_1959_poster.jpg/440px-Ben_hur_1959_poster.jpg)  | https://en.wikipedia.org/wiki/Ben-Hur_(1959_film) | 
 |     |   |    |    |  
-| **1958** <a name="1957"></a>| **Events** | **Visual** | **Source**|
+| **1958** <a name="1958"></a>| **Events** | **Visual** | **Source**|
 |  **Film**  |<a name=" hitchcock"></a> [Hitchcock's](#hitchcock) **"Vertigo"** features the first computer animation in a film in the **title sequence**  | [<img src="http://annyas.com/screenshots/images/1958/v-ah-17.jpg" width="150"/>](http://annyas.com/screenshots/images/1958/v-ah-17.jpg)  | https://computeranimationhistory-cgi.jimdofree.com/vertigo  | 
 |     |   |    |    |  
 | **1957** <a name="1957"></a>| **Events** | **Visual** | **Source**|
